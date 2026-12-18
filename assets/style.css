@@ -120,3 +120,42 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 0 24
 .comments { margin-top: 3.5em; padding-top: 1.6em; border-top: 1px solid var(--line); }
 .comments h2 { margin-top: 0; }
 #disqus_thread { min-height: 120px; }
+
+/* Part headings, letter badges, notes */
+h2.part { font-size: 28px; margin-top: 2.4em; padding-top: 1em; border-top: 2px solid var(--ink); }
+h2.part span { display: block; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 6px; }
+h3 .letter { display: inline-flex; align-items: center; justify-content: center; width: 1.6em; height: 1.6em; margin-right: .5em; border-radius: 6px; background: var(--accent); color: #fff; font-family: var(--sans); font-size: .8em; vertical-align: .08em; }
+.note { font-size: 14px; color: var(--muted); margin-top: -1em; }
+
+/* Counterexample box */
+.counter { background: #fbf6ef; border-left: 3px solid #b5651d; padding: 14px 18px; margin: 1.2em 0 1.8em; border-radius: 0 8px 8px 0; font-size: 15.5px; line-height: 1.65; }
+.counter p { margin: 0; }
+.counter-label { display: block; font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #9a4f12; margin-bottom: 4px; }
+
+/* PACT / HINT framework diagram */
+.framework { margin: 2em 0 2.4em; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--tint); }
+.fw-core { text-align: center; font-family: var(--serif); font-size: 21px; font-weight: 600; color: #fff; background: var(--ink); border-radius: 8px; padding: 12px 16px; }
+.fw-kicker { display: block; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #b9c6d6; }
+.fw-band { margin-top: 18px; position: relative; }
+.fw-band::before { content: ""; position: absolute; left: 50%; top: -18px; height: 18px; border-left: 2px dashed #9fb2c8; }
+.fw-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+.fw-word { font-family: var(--serif); font-size: 26px; font-weight: 600; letter-spacing: .12em; }
+.fw-sub { font-size: 13px; color: var(--muted); }
+.fw-pact .fw-word { color: var(--accent); }
+.fw-hint .fw-word { color: #b5651d; }
+.fw-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.fw-steps li { position: relative; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; padding: 10px 12px 12px; line-height: 1.4; }
+.fw-hint .fw-steps li { border-top-color: #b5651d; }
+.fw-steps b { display: block; font-family: var(--serif); font-size: 26px; color: var(--accent); line-height: 1.1; }
+.fw-hint .fw-steps b { color: #b5651d; }
+.fw-name { display: block; font-weight: 600; color: var(--ink); font-size: 14.5px; margin-top: 2px; }
+.fw-desc { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.fw-flow li:not(:last-child)::after { content: "\2192"; position: absolute; right: -11px; top: 14px; font-size: 15px; color: var(--accent); background: var(--tint); line-height: 1; }
+.framework figcaption { margin-top: 16px; font-size: 13.5px; color: var(--muted); text-align: center; }
+
+@media (max-width: 600px) {
+  .framework { padding: 16px; }
+  .fw-steps { grid-template-columns: repeat(2, 1fr); }
+  .fw-flow li:nth-child(2)::after { display: none; }
+  h2.part { font-size: 23px; }
+}
